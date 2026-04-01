@@ -1,0 +1,12 @@
+.header {
+  background-color: rgba(126, 51, 224, 1); 
+  color: white;
+  padding: 4px;
+  text-align: center;
+  width: 100%;
+  
+}
+
+.x:hover{
+    color:rgba(251, 46, 134, 1) !important ;
+}

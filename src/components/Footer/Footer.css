@@ -1,0 +1,29 @@
+footer{
+    background-color: rgba(238, 239, 251, 1);
+}
+.footerForm{
+    background-color: rgba(255, 255, 255, 0.649);
+    width:62%;
+
+}
+
+.subt{
+    background-color:rgba(251, 46, 134, 1);
+    color: white;
+}
+.footerBottom{
+    background-color: rgba(231, 228, 248, 1);
+}
+.footerCenter{
+    width:70%;
+}
+.icons{
+    width:10%;
+}
+h5{
+    margin-bottom: 20%;
+}
+
+link:hover{
+    color:rgba(251, 46, 134, 1) !important ;
+}

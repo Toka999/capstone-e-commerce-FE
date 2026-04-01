@@ -1,0 +1,20 @@
+.Magni{
+    background-color: rgba(251, 46, 134, 1);
+}
+.home{
+    color: rgba(251, 46, 134, 1);
+}
+.center{
+    width:78%;
+    margin-left:8%;
+}
+.form-search{
+    margin-left: 20%;
+}
+li{
+    margin-right:4%;
+}
+
+.nav-link:hover{
+    color:rgba(251, 46, 134, 1) !important ;
+}

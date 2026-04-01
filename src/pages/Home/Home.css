@@ -1,0 +1,64 @@
+.cColor{
+    color:#F2F0FF !important;
+}
+
+.cColor:hover{
+    color:#FB2E86 !important;
+}
+
+.text-pink {
+    color: #fb2e86;
+}
+
+.carousel-caption h1 {
+    color: #151875 !important; 
+}
+
+
+.carousel-indicators button {
+    width: 10px !important;
+    height: 10px !important;
+    transform: rotate(45deg);
+    margin: 0 5px !important;
+    background-color: transparent !important;
+    border: 1px solid #fb2e86 !important;
+}
+
+.carousel-indicators .active {
+    background-color: #fb2e86 !important;
+}
+
+
+.carousel-item {
+    transition: transform 0.8s ease-in-out;
+}
+
+.cardImage{
+    width: 100%;
+    height: 236px;
+    background-color: #F6F7FB;
+}
+.tilte{
+    text-align: center;
+    font-weight: bold;
+    color:#1A0B5B;
+}
+.width_control{
+    padding-left: 10% !important;
+    padding-right:10% ;
+}
+
+.featureCards{
+    background-color: #F7F7F7;
+    height: 100;
+
+}
+
+.text_color{
+    color:#151875;
+}
+.carousel-indicators{
+    padding: 0%;
+}
+
+

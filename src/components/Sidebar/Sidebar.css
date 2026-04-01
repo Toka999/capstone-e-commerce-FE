@@ -1,0 +1,19 @@
+.cat{
+    color: #151875;
+}
+.tit{
+    margin-bottom: 2%;
+    
+}
+aside{
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+
+.form-check-input:checked{
+    background-color:#FF3EB2 ;
+}
+
+.form-check-label{
+    color:gray;
+}
